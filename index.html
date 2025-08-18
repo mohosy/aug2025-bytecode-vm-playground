@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bytecode VM Playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Bytecode VM Playground</h1>
+      <p>Stack-based virtual machine with step execution, breakpoints, and memory inspection.</p>
+    </header>
+
+    <section class="controls">
+      <button id="sample">Load Sample Program</button>
+      <button id="step">Step</button>
+      <button id="run">Run</button>
+      <button id="reset">Reset</button>
+      <label>Run Delay
+        <input id="delay" type="range" min="20" max="500" value="120" step="10" />
+        <span id="delayVal">120ms</span>
+      </label>
+    </section>
+
+    <section class="grid">
+      <article>
+        <h2>Bytecode</h2>
+        <textarea id="program" spellcheck="false"></textarea>
+      </article>
+
+      <article>
+        <h2>State</h2>
+        <div class="state-row"><strong>PC:</strong> <span id="pc">0</span></div>
+        <div class="state-row"><strong>Stack:</strong> <span id="stack">[]</span></div>
+        <div class="state-row"><strong>Memory:</strong> <span id="memory">{}</span></div>
+        <div class="state-row"><strong>Output:</strong> <span id="output"></span></div>
+      </article>
+
+      <article>
+        <h2>Execution Trace</h2>
+        <pre id="trace"></pre>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

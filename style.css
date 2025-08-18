@@ -1,0 +1,101 @@
+:root {
+  --bg: #101014;
+  --panel: #1a1b24;
+  --line: #4a4d62;
+  --text: #f3f4ff;
+  --muted: #b3b5cc;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "IBM Plex Sans", "Segoe UI", Tahoma, sans-serif;
+  background:
+    radial-gradient(circle at 14% 10%, #2e2a53 0, transparent 35%),
+    radial-gradient(circle at 84% 18%, #223b56 0, transparent 33%),
+    var(--bg);
+}
+
+.app {
+  width: min(96vw, 1180px);
+  margin: 1rem auto;
+  border: 1px solid #525671;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #202230, #191a25);
+  padding: 1rem;
+}
+
+h1, h2 { margin: 0; }
+
+p {
+  margin-top: 0.35rem;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: end;
+  margin: 0.85rem 0;
+}
+
+button, input {
+  border: 1px solid #646a8a;
+  border-radius: 10px;
+  background: #2a2d42;
+  color: var(--text);
+  font: inherit;
+  padding: 0.45rem 0.58rem;
+}
+
+button {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.86rem;
+}
+
+input[type="range"] {
+  width: 170px;
+  accent-color: #6be0ff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 0.6rem;
+}
+
+article {
+  border: 1px solid #585c78;
+  border-radius: 12px;
+  background: #222433;
+  padding: 0.55rem;
+}
+
+textarea, pre {
+  width: 100%;
+  min-height: 290px;
+  margin-top: 0.35rem;
+  border: 1px solid #65698a;
+  border-radius: 10px;
+  background: #181b29;
+  color: #ecf2ff;
+  padding: 0.55rem;
+  font: 12px/1.45 "JetBrains Mono", monospace;
+  overflow: auto;
+}
+
+.state-row {
+  margin-top: 0.35rem;
+  padding: 0.3rem;
+  border-bottom: 1px solid #4f5270;
+  font-size: 0.9rem;
+}
