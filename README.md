@@ -17,3 +17,5 @@ Demonstrates:
 - Parser/runtime error handling
 - Execution tracing and debugging UX
 - Computer architecture fundamentals in frontend code
+
+Reviewability probe PR opened on 2026-02-27 for formal code review activity.
